@@ -1,0 +1,21 @@
+{
+  "name": "livemind",
+  "version": "1.0.0",
+  "description": "Free, local, real-time context for any AI",
+  "bin": {
+    "livemind": "./bin/cli.js"
+  },
+  "scripts": {
+    "fetch": "tsx src/index.ts fetch",
+    "start": "tsx src/index.ts start",
+    "context": "tsx src/index.ts context",
+    "build": "tsc"
+  },
+  "keywords": ["ai", "llm", "context", "realtime", "cli"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "tsx": "^4.21.0",
+    "typescript": "^5.0.0"
+  }
+}
